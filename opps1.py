@@ -14,7 +14,7 @@ class Employee:
 sam = Employee()
 
 #Printing Attribute
-print(sam.salary)
+# print(sam.salary)
 
 #Calling a Method 
 sam.travel("Goa")
