@@ -7,17 +7,19 @@ class chatbook:
 
     
     def menu(self): 
-        user_input = input("""Welcome to chatbook !! How Would You like to Proceed ?"
+        user_input = input("""
+                           Welcome to chatbook !! How Would You like to Proceed ?
                             1. Press 1 to signup
                             2. Press 2 to signin
                             3. Press 3 to write a post
                             4. Press 4 to message a friend
-                            5. Press any other key to exit """)
+                            5. Press any other key to exit 
+                           """)
         
         if user_input == "1":
-            pass
+            self.signup()
         elif user_input == "2": 
-            pass
+            self.signin()
         elif user_input == "3" : 
             pass
         elif user_input == "4" : 
@@ -25,5 +27,26 @@ class chatbook:
         else:
             exit()
 
+    def signup(self): 
+        email = input("Enter your emial here -> ")
+        pwd = input("Enter your password here -> ")
+        self.username = email
+        self.password = pwd
+        print("You have signedup sucessfully !! ")
+        print("\n")
+        self.menu()
 
+    def signin(self): 
+        if self.username == '' and self.password == '':
+            print("Please signup first by pressing 1 in menu")
+        else: 
+            uname = input("Enter your emial here -> ")
+            pwd = input("Enter your password here -> ")
+            if self.username == uname and self.password== pwd: 
+                print("You have signed in sucessfully !!")
+                self.loggedin = True
+            else:
+                print("Plese input correct credentials..")
+        print("\n")
+        self.menu()
 obj = chatbook()
