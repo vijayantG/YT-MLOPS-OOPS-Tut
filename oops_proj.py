@@ -13,17 +13,18 @@ class chatbook:
                             2. Press 2 to signin
                             3. Press 3 to write a post
                             4. Press 4 to message a friend
-                            5. Press any other key to exit 
-                           """)
+                            5. Press any aprt from 1,2,3 and 4 key to exit 
+                           
+                           -> """)
         
         if user_input == "1":
             self.signup()
         elif user_input == "2": 
             self.signin()
         elif user_input == "3" : 
-            pass
+            self.my_Post()
         elif user_input == "4" : 
-            pass
+            self.send_Message()
         else:
             exit()
 
@@ -46,7 +47,28 @@ class chatbook:
                 print("You have signed in sucessfully !!")
                 self.loggedin = True
             else:
-                print("Plese input correct credentials..")
+                print("Plese provide the correct input credentials..")
         print("\n")
         self.menu()
-obj = chatbook()
+
+
+    def my_Post(self):
+        if self.loggedin == True:
+            txt = input("Write a post here -> ..")
+            print(f"following context has been posted ->{txt}")
+        else: 
+            print("You need to singin first to post")
+        print("\n")
+        self.menu()
+
+    def send_Message(self):
+        if self.loggedin == True:
+            txt = input("Enter your message here -> ")
+            frnd = input("Whom to send this message ?")
+            print(f"Your message has been sent to {frnd}")
+        else:
+            print("You need to singin first to send message")
+        print("\n")
+        self.menu()
+
+# obj = chatbook()

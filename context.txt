@@ -8,3 +8,7 @@
     > Code Reusability 
     > Debugging 
     > Easy to collab 
+5. End to end project (Chatbook class)
+    > Encapsulation
+    > Getter and Setter 
+    > Static method
