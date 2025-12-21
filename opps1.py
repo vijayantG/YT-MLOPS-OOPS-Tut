@@ -12,6 +12,9 @@ class Employee:
 
 # object creation MUST be outside the class
 sam = Employee()
+sam.name = "sam kumar"
+# Attribute created outside the constructor
+# print(sam.name)
 
 #Printing Attribute
 # print(sam.salary)
